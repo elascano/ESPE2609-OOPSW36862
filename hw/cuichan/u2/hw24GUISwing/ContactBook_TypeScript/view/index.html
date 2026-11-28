@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Contacts Book</title>
+  <style>
+    body {
+      background: #d6d9df;
+      margin: 0;
+      display: flex;
+      justify-content: center;
+      padding: 20px;
+      font-family: "Segoe UI", sans-serif;
+      font-size: 13px;
+    }
+    .window { width: 580px; padding: 15px 25px; }
+    h2 { text-align: center; font-weight: normal; font-size: 14px; margin: 10px 0 35px; }
+    .splash { text-align: center; padding-top: 70px; }
+    .splash .subtitle { margin: 28px 0 35px; }
+    .splash .meta { display: flex; justify-content: center; gap: 120px; margin-bottom: 35px; }
+    .login-grid { display: grid; grid-template-columns: 160px 235px; gap: 10px 25px; align-items: center; justify-content: center; }
+    .grid { display: grid; grid-template-columns: 135px 120px 95px 150px; gap: 10px 8px; align-items: center; }
+    label { text-align: right; }
+    label.inline { text-align: left; }
+    label.top { align-self: start; padding-top: 2px; }
+    .row-span-4 { grid-row: span 4; }
+    input[type="text"], input[type="password"], input[type="date"], select, textarea { font-family: inherit; font-size: 13px; border: 1px solid #999; padding: 2px 4px; }
+    textarea { overflow-y: scroll; resize: none; }
+    .pnl-buttons { display: flex; justify-content: center; gap: 25px; margin-top: 40px; }
+    button { padding: 4px 18px; font-family: inherit; font-size: 13px; }
+    .menu-window { padding: 0; border: 1px solid #b5b8be; min-height: 360px; }
+    .menubar { display: flex; background: #e6e8ec; border-bottom: 1px solid #b5b8be; padding: 2px 6px; }
+    .menu-item, .submenu-item { position: relative; padding: 4px 10px; cursor: default; }
+    .menu-item:hover, .submenu-item:hover, .dropdown button:hover { background: #c9d8eb; }
+    .dropdown, .submenu { display: none; position: absolute; left: 0; top: 100%; background: #f2f3f5; border: 1px solid #999; min-width: 130px; z-index: 10; }
+    .submenu { left: 100%; top: 0; }
+    .menu-item:hover > .dropdown, .submenu-item:hover > .submenu { display: block; }
+    .dropdown button { display: block; width: 100%; text-align: left; border: none; background: transparent; padding: 5px 12px; }
+    .submenu-item { display: flex; justify-content: space-between; }
+  </style>
+</head>
+<body>
+  <div id="app"></div>
+  <script src="../model/Contacts.js"></script>
+  <script src="./FrmContacts.js"></script>
+  <script src="./FrmContactsBook.js"></script>
+  <script src="./FrmLogin.js"></script>
+  <script src="./ContactsSplashScreen.js"></script>
+</body>
+</html>
