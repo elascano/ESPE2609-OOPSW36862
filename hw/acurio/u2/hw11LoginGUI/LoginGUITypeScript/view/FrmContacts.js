@@ -1,0 +1,65 @@
+"use strict";
+function getValue(id) {
+    return document.getElementById(id).value.trim();
+}
+function showError(id, message) {
+    alert(message);
+    document.getElementById(id)?.focus();
+}
+function showContacts() {
+    document.getElementById("contactForm").reset();
+    showScreen("contactsScreen");
+}
+function saveContact() {
+    const idText = getValue("contactId");
+    const fullName = getValue("fullName");
+    const email = getValue("email");
+    const phone = getValue("phone");
+    const dateText = getValue("birthDate");
+    if (!/^\d+$/.test(idText)) {
+        showError("contactId", "ID must contain only numbers.");
+        return;
+    }
+    const id = Number(idText);
+    if (!Number.isSafeInteger(id) || id <= 0) {
+        showError("contactId", "ID must be a positive number.");
+        return;
+    }
+    if (fullName.length < 2 || !/^[\p{L} ]+$/u.test(fullName)) {
+        showError("fullName", "Enter a valid full name without numbers.");
+        return;
+    }
+    if (!/^[A-Za-z0-9._%+-]+@[A-Za-z0-9.-]+\.[A-Za-z]{2,}$/.test(email)) {
+        showError("email", "Enter a valid email address.");
+        return;
+    }
+    if (!/^09[0-9]{8}$/.test(phone)) {
+        showError("phone", "Phone number must have 10 digits and start with 09.");
+        return;
+    }
+    if (!/^[0-9]{2}\/[0-9]{2}\/[0-9]{4}$/.test(dateText)) {
+        showError("birthDate", "Invalid birth date. Use dd/MM/yyyy.");
+        return;
+    }
+    const parts = dateText.split("/");
+    const day = Number(parts[0]);
+    const month = Number(parts[1]);
+    const year = Number(parts[2]);
+    const birthDate = new Date(year, month - 1, day);
+    if (year <= 0 || birthDate.getDate() !== day ||
+        birthDate.getMonth() !== month - 1 ||
+        birthDate.getFullYear() !== year) {
+        showError("birthDate", "Invalid birth date. Use dd/MM/yyyy.");
+        return;
+    }
+    if (birthDate > new Date()) {
+        showError("birthDate", "Birth date cannot be in the future.");
+        return;
+    }
+    const hobbiesList = document.getElementById("hobbies");
+    const hobbies = Array.from(hobbiesList.selectedOptions).map(option => option.value);
+    const known = document.getElementById("known").checked;
+    const contact = new Contact(id, fullName, email, phone, getValue("instagram"), getValue("facebook"), known, getValue("contactType"), getValue("gender"), hobbies, birthDate, getValue("comments"));
+    alert("Contact Details\n\n" + contact.toString());
+    showContactsBook();
+}
