@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Contacts Book</title>
+  <style>
+    body {
+      background: #2b2b2b;
+      display: flex;
+      justify-content: center;
+      padding: 20px;
+      font-family: "Segoe UI", sans-serif;
+      font-size: 13px;
+    }
+    .window {
+      background: #d6d9df;
+      width: 600px;
+      padding: 25px 30px 60px;
+      border-radius: 4px;
+    }
+    h2 {
+      text-align: center;
+      font-weight: normal;
+      font-size: 16px;
+      margin: 5px 0 35px;
+    }
+    .grid {
+      display: grid;
+      grid-template-columns: 130px 180px 80px 160px;
+      gap: 12px 8px;
+      align-items: center;
+    }
+    label {
+      text-align: right;
+    }
+    label.inline {
+      text-align: left;
+    }
+    label.bottom {
+      align-self: end;
+      padding-bottom: 12px;
+    }
+    .row-span-4 {
+      grid-row: span 4;
+    }
+    input[type="text"], select, textarea {
+      font-family: inherit;
+      font-size: 13px;
+      border: 1px solid #999;
+      padding: 2px 4px;
+    }
+    textarea {
+      overflow: scroll;
+      resize: none;
+    }
+    .pnl-buttons {
+      height: 50px;
+    }
+  </style>
+</head>
+<body>
+  <div id="app"></div>
+  <script src="../model/Contact.js"></script>
+  <script src="./FrmContact.js"></script>
+</body>
+</html>

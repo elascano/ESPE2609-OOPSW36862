@@ -1,0 +1,306 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contacts Book</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background: #f1f1f1;
+            margin: 0;
+        }
+
+        main {
+            max-width: 800px;
+            margin: 30px auto;
+            padding: 25px;
+            background: white;
+        }
+
+        h2, h3, p.center {
+            text-align: center;
+        }
+
+        .screen {
+            display: none;
+        }
+
+        .center {
+            text-align: center;
+        }
+
+        .buttons {
+            display: flex;
+            justify-content: center;
+            gap: 25px;
+            margin-top: 25px;
+        }
+
+        button {
+            padding: 7px 20px;
+            cursor: pointer;
+        }
+
+        .login-form {
+            max-width: 350px;
+            margin: 20px auto;
+        }
+
+        .columns {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 25px;
+        }
+
+        .field {
+            display: grid;
+            grid-template-columns: 130px 1fr;
+            gap: 8px;
+            align-items: start;
+            margin-bottom: 14px;
+        }
+
+        label {
+            text-align: right;
+            padding-top: 5px;
+            font-size: 14px;
+        }
+
+        input[type="text"],
+        input[type="password"],
+        select, textarea {
+            width: 100%;
+            box-sizing: border-box;
+            padding: 5px;
+        }
+
+        nav {
+            display: flex;
+            gap: 15px;
+            border-bottom: 1px solid #ccc;
+            padding-bottom: 12px;
+        }
+
+        details {
+            position: relative;
+        }
+
+        details summary {
+            cursor: pointer;
+        }
+
+        .menu-items {
+            position: absolute;
+            background: white;
+            padding: 8px;
+            border: 1px solid #ccc;
+            width: 140px;
+            z-index: 1;
+        }
+
+        .menu-items button {
+            width: 100%;
+            text-align: left;
+            background: white;
+            border: none;
+            padding: 8px;
+        }
+
+        .menu-items button:hover {
+            background: #eee;
+        }
+
+        .menu-items button:disabled {
+            color: #999;
+        }
+
+        @media (max-width: 720px) {
+            .columns {
+                grid-template-columns: 1fr;
+            }
+
+            main {
+                margin: 10px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <main>
+        <section id="splashScreen" class="screen center">
+            <h2>Isaac's Contact Book</h2>
+            <p>Infinite Loops Developers for fun</p>
+            <p>(C)2026</p>
+            <p>0.9.0</p>
+            <button onclick="showLogin()">Continue</button>
+        </section>
+
+        <section id="loginScreen" class="screen">
+            <h2>LOGIN TO CONTACTS</h2>
+
+            <div class="login-form">
+                <div class="field">
+                    <label for="userName">User Name:</label>
+                    <input id="userName" type="text">
+                </div>
+                <div class="field">
+                    <label for="password">Password:</label>
+                    <input id="password" type="password"
+                           onkeydown="if(event.key === 'Enter') login()">
+                </div>
+                <div class="field">
+                    <label for="userType">Type:</label>
+                    <select id="userType">
+                        <option>Manager</option>
+                        <option>Friend</option>
+                    </select>
+                </div>
+            </div>
+
+            <div class="buttons">
+                <button onclick="login()">Login</button>
+                <button onclick="showSplash()">Cancel</button>
+            </div>
+        </section>
+
+        <section id="bookScreen" class="screen">
+            <nav>
+                <details>
+                    <summary>Contacts Book</summary>
+                    <div class="menu-items">
+                        <button onclick="showSplash()">About</button>
+                        <button onclick="showSplash()">Logout</button>
+                        <button onclick="exitApp()">Exit</button>
+                    </div>
+                </details>
+
+                <details>
+                    <summary>Contact</summary>
+                    <div class="menu-items">
+                        <button onclick="showContacts()">Add</button>
+                        <button disabled>Search</button>
+                    </div>
+                </details>
+
+                <details>
+                    <summary>Help</summary>
+                    <div class="menu-items">
+                        <p>Use Guide</p>
+                        <button disabled>Print out</button>
+                        <button disabled>On Line</button>
+                    </div>
+                </details>
+            </nav>
+
+            <h2 style="margin-top: 95px;">CONTACTS BOOK</h2>
+        </section>
+
+        <section id="contactsScreen" class="screen">
+            <h2>ADD CONTACT</h2>
+
+            <form id="contactForm"
+                  onsubmit="event.preventDefault(); saveContact()">
+                <div class="columns">
+                    <div>
+                        <div class="field">
+                            <label for="contactId">ID:</label>
+                            <input id="contactId" type="text">
+                        </div>
+                        <div class="field">
+                            <label for="fullName">Full Name:</label>
+                            <input id="fullName" type="text">
+                        </div>
+                        <div class="field">
+                            <label for="email">Email:</label>
+                            <input id="email" type="text">
+                        </div>
+                        <div class="field">
+                            <label for="phone">Cell Phone Number:</label>
+                            <input id="phone" type="text">
+                        </div>
+                        <div class="field">
+                            <label for="instagram">Instagram:</label>
+                            <input id="instagram" type="text">
+                        </div>
+                        <div class="field">
+                            <label for="facebook">Facebook:</label>
+                            <input id="facebook" type="text">
+                        </div>
+                        <div class="field">
+                            <label for="known">Known:</label>
+                            <div>
+                                <input id="known" type="checkbox"> Yes
+                            </div>
+                        </div>
+                    </div>
+
+                    <div>
+                        <div class="field">
+                            <label for="contactType">Type:</label>
+                            <select id="contactType">
+                                <option>Friend</option>
+                                <option>Family</option>
+                                <option>Job Mate</option>
+                                <option>Team Mate</option>
+                                <option>High School</option>
+                                <option value="">Other</option>
+                            </select>
+                        </div>
+
+                        <div class="field">
+                            <label for="gender">Gender:</label>
+                            <select id="gender">
+                                <option>M</option>
+                                <option>F</option>
+                            </select>
+                        </div>
+
+                        <div class="field">
+                            <label for="hobbies">Hobbies:</label>
+                            <select id="hobbies" multiple size="8">
+                                <option>Play the guitar</option>
+                                <option>Watch movies</option>
+                                <option>Play soccer</option>
+                                <option>Play Basketball</option>
+                                <option>Reading</option>
+                                <option>Cooking</option>
+                                <option>Swimming</option>
+                            </select>
+                        </div>
+
+                        <div class="field">
+                            <label for="birthDate">Birth Date:</label>
+                            <input id="birthDate" type="text"
+                                   placeholder="dd/MM/yyyy">
+                        </div>
+
+                        <div class="field">
+                            <label for="comments">Comments:</label>
+                            <textarea id="comments" rows="5"></textarea>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="buttons">
+                    <button type="submit">Save</button>
+                    <button type="button"
+                            onclick="showContactsBook()">Cancel</button>
+                </div>
+            </form>
+        </section>
+
+        <section id="exitScreen" class="screen center">
+            <h2>Application closed</h2>
+            <button onclick="showSplash()">Return to Welcome</button>
+        </section>
+    </main>
+
+    <script src="../model/Contact.js"></script>
+    <script src="ContactsSplashScreen.js"></script>
+    <script src="FrmLogin.js"></script>
+    <script src="FrmContactsBook.js"></script>
+    <script src="FrmContacts.js"></script>
+    <script>showSplash();</script>
+</body>
+</html>
