@@ -1,0 +1,19 @@
+{
+  "name": "contcactsbook",
+  "version": "1.0.0",
+  "description": "Contacts Book (TypeScript version) - GUI with validation",
+  "private": true,
+  "scripts": {
+    "typecheck": "tsc --noEmit",
+    "build": "npm run typecheck && esbuild src/main/ts/main.ts --bundle --format=iife --target=es2020 --outfile=dist/bundle.js",
+    "test": "tsx --test src/test/ts/*.test.ts"
+  },
+  "devDependencies": {
+    "@types/jsdom": "^21.1.7",
+    "@types/node": "^22.10.0",
+    "esbuild": "^0.24.0",
+    "jsdom": "^25.0.1",
+    "tsx": "^4.19.2",
+    "typescript": "^5.6.3"
+  }
+}
