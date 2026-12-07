@@ -1,0 +1,131 @@
+/* @author Andrés Pachacama, ByteWorks, @ESPE */
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    min-height: 100vh;
+    display: grid;
+    place-items: center;
+    background: #e9edf2;
+    font-family: "Segoe UI", Tahoma, sans-serif;
+    font-size: 14px;
+}
+
+.window {
+    width: 470px;
+    background: #ffffff;
+    border: 1px solid #c3c9d1;
+    border-radius: 6px;
+    box-shadow: 0 6px 18px rgba(0, 0, 0, 0.12);
+}
+
+.title {
+    padding: 14px;
+    text-align: center;
+    font-size: 20px;
+    font-weight: 700;
+    border-bottom: 1px solid #e1e5ea;
+}
+
+.data {
+    display: grid;
+    grid-template-columns: 140px 1fr;
+    gap: 9px 12px;
+    align-items: center;
+    padding: 18px 24px;
+}
+
+.data label {
+    font-weight: 600;
+}
+
+.data label[for="lstHobbies"],
+.data label[for="txtaComments"] {
+    align-self: start;
+    padding-top: 4px;
+}
+
+input[type="text"],
+select,
+textarea {
+    width: 100%;
+    padding: 5px 7px;
+    font: inherit;
+    border: 2px solid #b0b0b0;
+    border-radius: 4px;
+    outline: none;
+}
+
+select.short {
+    width: 70px;
+}
+
+input[type="text"]:focus,
+textarea:focus,
+select:focus {
+    border-color: #5b8def;
+}
+
+input.invalid,
+input.invalid:focus {
+    border-color: #d32f2f;
+}
+
+input.valid,
+input.valid:focus {
+    border-color: #2e7d32;
+}
+
+input.rejected {
+    background: #fdecea;
+}
+
+.buttons {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    padding: 12px 0 18px;
+}
+
+button {
+    min-width: 110px;
+    padding: 7px 14px;
+    font: inherit;
+    font-weight: 600;
+    border: 1px solid #8a94a3;
+    border-radius: 4px;
+    background: #f4f6f8;
+    cursor: pointer;
+}
+
+button:hover {
+    background: #e3e8ee;
+}
+
+dialog {
+    width: 420px;
+    border: 1px solid #c3c9d1;
+    border-top: 5px solid #2e7d32;
+    border-radius: 6px;
+    padding: 16px 20px;
+}
+
+dialog.error {
+    border-top-color: #d32f2f;
+}
+
+dialog h3 {
+    margin: 0 0 10px;
+}
+
+dialog pre {
+    margin: 0 0 14px;
+    white-space: pre-wrap;
+    font-family: inherit;
+}
+
+dialog::backdrop {
+    background: rgba(0, 0, 0, 0.35);
+}
