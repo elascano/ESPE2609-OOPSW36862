@@ -1,0 +1,16 @@
+{
+  "name": "contacts-book-buttons-ts",
+  "version": "1.0.0",
+  "description": "HW10 - Contacts Book GUI Buttons (TypeScript + HTML)",
+  "author": "Andrés Pachacama, ByteWorks, @ESPE",
+  "license": "ISC",
+  "private": true,
+  "scripts": {
+    "build": "tsc --noEmit && esbuild src/main.ts --bundle --outfile=dist/app.js",
+    "watch": "esbuild src/main.ts --bundle --outfile=dist/app.js --watch"
+  },
+  "devDependencies": {
+    "esbuild": "^0.24.0",
+    "typescript": "^5.7.2"
+  }
+}

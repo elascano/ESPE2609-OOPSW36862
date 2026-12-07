@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="author" content="Andrés Pachacama, ByteWorks, @ESPE">
+    <title>Contacts Book</title>
+    <link rel="stylesheet" href="styles.css">
+    <script src="dist/app.js" defer></script>
+</head>
+<body>
+    <main class="window">
+        <header class="title">ADD CONTACT</header>
+
+        <form id="frmContact" class="data" onsubmit="return false" novalidate>
+            <label for="txtId">id:</label>
+            <input id="txtId" type="text" inputmode="numeric" title="Solo números, máximo 9 dígitos">
+
+            <label for="txtFullName">Full Name:</label>
+            <input id="txtFullName" type="text" title="Solo letras (se permiten tildes y ñ) y espacios">
+
+            <label for="txtEmail">Email:</label>
+            <input id="txtEmail" type="text" placeholder="usuario@espe.edu.ec">
+
+            <label for="txtCellPhoneNumber">Cell Phone Number:</label>
+            <input id="txtCellPhoneNumber" type="text" inputmode="numeric" placeholder="0991234567">
+
+            <label for="txtInstagram">Instagram:</label>
+            <input id="txtInstagram" type="text">
+
+            <label for="txtFacebook">Facebook:</label>
+            <input id="txtFacebook" type="text">
+
+            <label for="chkIsKnow">Know:</label>
+            <span><input id="chkIsKnow" type="checkbox"> Yes</span>
+
+            <label for="cmbTypeOfContact">Type:</label>
+            <select id="cmbTypeOfContact">
+                <option>Friend</option>
+                <option>Gym</option>
+                <option>High School</option>
+                <option>Job</option>
+            </select>
+
+            <label for="cmbGender">Gender:</label>
+            <select id="cmbGender" class="short">
+                <option>F</option>
+                <option>M</option>
+            </select>
+
+            <label for="lstHobbies">Hobbies:</label>
+            <select id="lstHobbies" multiple size="4" title="Ctrl + clic para elegir varios">
+                <option>The guitar</option>
+                <option>The listen to music</option>
+                <option>The basketball</option>
+                <option>The soccer</option>
+            </select>
+
+            <label for="txtDate">Birth Day:</label>
+            <input id="txtDate" type="text" inputmode="numeric" placeholder="dd/MM/aaaa" title="Formato dd/MM/aaaa">
+
+            <label for="txtaComments">Comments:</label>
+            <textarea id="txtaComments" rows="4"></textarea>
+        </form>
+
+        <footer class="buttons">
+            <button id="btnSave" type="button">SAVE</button>
+            <button id="btnCancel" type="button">CANCEL</button>
+        </footer>
+    </main>
+
+    <dialog id="dlgMessage">
+        <h3 id="dlgTitle"></h3>
+        <pre id="dlgText"></pre>
+        <button id="btnCloseDialog" type="button">OK</button>
+    </dialog>
+</body>
+</html>
