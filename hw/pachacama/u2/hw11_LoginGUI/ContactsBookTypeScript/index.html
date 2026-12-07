@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="author" content="Andrés Pachacama, ByteWorks, @ESPE">
+    <title>Contacts Book</title>
+    <link rel="stylesheet" href="styles.css">
+    <script src="dist/app.js" defer></script>
+</head>
+<body>
+    <section id="splashScreen" class="screen" hidden>
+        <div class="window splash">
+            <h1 id="lblAppName"></h1>
+            <p id="lblTeam" class="team"></p>
+            <p id="lblCopyright"></p>
+            <p id="lblVersion" class="muted"></p>
+            <button id="btnContinue" type="button">CONTINUE</button>
+        </div>
+    </section>
+
+    <section id="loginScreen" class="screen" hidden>
+        <form id="frmLogin" class="window login" novalidate>
+            <header class="title">LOGIN TO CONTACTS</header>
+            <div class="data">
+                <label for="txtUserName">User Name:</label>
+                <input id="txtUserName" type="text" autocomplete="username">
+
+                <label for="pwdPassword">Password:</label>
+                <input id="pwdPassword" type="password" autocomplete="current-password">
+
+                <label for="cmbUserType">Type:</label>
+                <select id="cmbUserType">
+                    <option>Manager</option>
+                    <option>Friend</option>
+                </select>
+            </div>
+            <p id="lblLoginMessage" class="login-message" role="alert"></p>
+            <footer class="buttons">
+                <button id="btnLogin" type="submit">LOGIN</button>
+                <button id="btnLoginCancel" type="button">CANCEL</button>
+            </footer>
+        </form>
+    </section>
+
+    <section id="bookScreen" class="screen book" hidden>
+        <nav class="menu-bar">
+            <div class="menu">
+                <button class="menu-title" type="button">Contacts Book</button>
+                <div class="menu-items">
+                    <button id="itmAbout" type="button">About</button>
+                    <button id="itmLogout" type="button">Logout</button>
+                    <hr>
+                    <button id="itmExit" type="button">Exit</button>
+                </div>
+            </div>
+            <div class="menu">
+                <button class="menu-title" type="button">Contact</button>
+                <div class="menu-items">
+                    <button id="itmAdd" type="button">Add</button>
+                    <button type="button" disabled title="Próximamente">Search</button>
+                </div>
+            </div>
+            <div class="menu">
+                <button class="menu-title" type="button">Help</button>
+                <div class="menu-items">
+                    <div class="submenu">
+                        <button type="button">Use Guide &#9656;</button>
+                        <div class="menu-items">
+                            <button type="button" disabled title="Próximamente">Print out</button>
+                            <button type="button" disabled title="Próximamente">On Line</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </nav>
+
+        <div class="book-content">
+            <div id="pnlWelcome" class="welcome">
+                <h1>CONTACTS BOOK</h1>
+                <p id="lblWelcome"></p>
+                <p class="muted">Use el menú Contact &gt; Add para agregar un contacto</p>
+            </div>
+
+            <div class="window" id="pnlContacts" hidden>
+                <header class="title">ADD CONTACT<button id="btnCloseContacts" class="close" type="button" title="Cerrar">&times;</button></header>
+
+                <form id="frmContact" class="data" onsubmit="return false" novalidate>
+                    <label for="txtId">id:</label>
+                    <input id="txtId" type="text" inputmode="numeric" title="Solo números, máximo 9 dígitos">
+
+                    <label for="txtFullName">Full Name:</label>
+                    <input id="txtFullName" type="text" title="Solo letras (se permiten tildes y ñ) y espacios">
+
+                    <label for="txtEmail">Email:</label>
+                    <input id="txtEmail" type="text" placeholder="usuario@espe.edu.ec">
+
+                    <label for="txtCellPhoneNumber">Cell Phone Number:</label>
+                    <input id="txtCellPhoneNumber" type="text" inputmode="numeric" placeholder="0991234567">
+
+                    <label for="txtInstagram">Instagram:</label>
+                    <input id="txtInstagram" type="text">
+
+                    <label for="txtFacebook">Facebook:</label>
+                    <input id="txtFacebook" type="text">
+
+                    <label for="chkIsKnow">Know:</label>
+                    <span><input id="chkIsKnow" type="checkbox"> Yes</span>
+
+                    <label for="cmbTypeOfContact">Type:</label>
+                    <select id="cmbTypeOfContact">
+                        <option>Friend</option>
+                        <option>Gym</option>
+                        <option>High School</option>
+                        <option>Job</option>
+                    </select>
+
+                    <label for="cmbGender">Gender:</label>
+                    <select id="cmbGender" class="short">
+                        <option>F</option>
+                        <option>M</option>
+                    </select>
+
+                    <label for="lstHobbies">Hobbies:</label>
+                    <select id="lstHobbies" multiple size="4" title="Ctrl + clic para elegir varios">
+                        <option>The guitar</option>
+                        <option>The listen to music</option>
+                        <option>The basketball</option>
+                        <option>The soccer</option>
+                    </select>
+
+                    <label for="txtDate">Birth Day:</label>
+                    <input id="txtDate" type="text" inputmode="numeric" placeholder="dd/MM/aaaa" title="Formato dd/MM/aaaa">
+
+                    <label for="txtaComments">Comments:</label>
+                    <textarea id="txtaComments" rows="4"></textarea>
+                </form>
+
+                <footer class="buttons">
+                    <button id="btnSave" type="button">SAVE</button>
+                    <button id="btnCancel" type="button">CANCEL</button>
+                </footer>
+            </div>
+        </div>
+    </section>
+
+    <section id="exitScreen" class="screen" hidden>
+        <div class="window splash">
+            <h1>Hasta pronto</h1>
+            <p class="muted">Ya puede cerrar esta pestaña.</p>
+        </div>
+    </section>
+
+    <dialog id="dlgMessage">
+        <h3 id="dlgTitle"></h3>
+        <pre id="dlgText"></pre>
+        <button id="btnCloseDialog" type="button">OK</button>
+    </dialog>
+</body>
+</html>
