@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>ContactsBook</title>
+  <style>
+    body { font-family: "Segoe UI", sans-serif; background: #ececec; display: flex; justify-content: center; padding: 20px; }
+    .window { background: #f4f4f4; border: 1px solid #bbb; width: 680px; padding: 20px; box-shadow: 0 2px 8px rgba(0,0,0,0.1); }
+    h2 { text-align: center; margin-bottom: 25px; font-size: 16px; }
+    .grid { display: grid; grid-template-columns: 1fr 1fr; gap: 25px; }
+    .field { display: flex; align-items: center; margin-bottom: 12px; }
+    .field label { width: 135px; text-align: right; margin-right: 10px; font-size: 13px; }
+    .field input[type="text"], .field input[type="email"], .field input[type="date"], .field select, .field textarea {
+      flex: 1; padding: 4px 6px; border: 1px solid #aaa; font-size: 13px;
+    }
+    .buttons { text-align: center; margin-top: 20px; padding-top: 15px; border-top: 1px solid #ddd; }
+    button { padding: 6px 18px; cursor: pointer; }
+  </style>
+</head>
+<body>
+  <form id="frmContacts" class="window">
+    <h2>CONTACT</h2>
+    <div class="grid">
+      <div>
+        <div class="field"><label for="txtId">id:</label><input type="text" id="txtId" style="max-width: 60px;" /></div>
+        <div class="field"><label for="txtFullName">Full Name:</label><input type="text" id="txtFullName" /></div>
+        <div class="field"><label for="txtEmail">E-mail:</label><input type="email" id="txtEmail" /></div>
+        <div class="field"><label for="txtCellPhoneNumber">Cell Phone Number:</label><input type="text" id="txtCellPhoneNumber" /></div>
+        <div class="field"><label for="txtInstagram">Instagram:</label><input type="text" id="txtInstagram" /></div>
+        <div class="field"><label for="txtFacebook">Facebook:</label><input type="text" id="txtFacebook" /></div>
+        <div class="field"><label for="chkKnown">Known:</label><input type="checkbox" id="chkKnown" /> Yes</div>
+      </div>
+
+      <div>
+        <div class="field">
+          <label for="cmbTypeOfContact">Type:</label>
+          <select id="cmbTypeOfContact">
+            <option>Friend</option>
+            <option>Family</option>
+            <option>Job Mate</option>
+            <option>Team Mate</option>
+            <option>High School</option>
+            <option>Gym</option>
+          </select>
+        </div>
+        <div class="field">
+          <label for="cmbGender">Gender:</label>
+          <select id="cmbGender">
+            <option>Male</option>
+            <option>Female</option>
+          </select>
+        </div>
+        <div class="field" style="align-items: flex-start;">
+          <label for="lstHobbies">Hobbies:</label>
+          <select id="lstHobbies" multiple size="7">
+            <option>Play the Guitar</option>
+            <option>Watch movies</option>
+            <option>Play Soccer</option>
+            <option>Play Basketball</option>
+            <option>Cooking</option>
+            <option>Reading</option>
+            <option>Running</option>
+            <option>Swimming</option>
+          </select>
+        </div>
+        <div class="field"><label for="txtBirthDate">BirthDate:</label><input type="date" id="txtBirthDate" /></div>
+        <div class="field" style="align-items: flex-start;">
+          <label for="txtComments">Comments:</label>
+          <textarea id="txtComments" rows="4"></textarea>
+        </div>
+      </div>
+    </div>
+
+    <div class="buttons">
+      <button type="submit">Save / Preview</button>
+    </div>
+  </form>
+
+  <script type="module" src="./dist/view/FrmContacts.js"></script>
+</body>
+</html>
