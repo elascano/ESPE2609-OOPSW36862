@@ -1,8 +1,0 @@
-node_modules/
-build/
-dist/
-target/
-__pycache__/
-*.pyc
-.env
-nbproject/private/
