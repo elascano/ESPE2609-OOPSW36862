@@ -1,0 +1,16 @@
+{
+  "name": "vehicle-app",
+  "version": "1.1.0",
+  "type": "module",
+  "description": "ws21 Exam solution - Vehicle: CRUD with arrays and a JSON file",
+  "author": "Carlos Parra",
+  "scripts": {
+    "build": "tsc",
+    "start": "tsx src/view/VehicleApp.ts"
+  },
+  "devDependencies": {
+    "@types/node": "^22.0.0",
+    "tsx": "^4.19.0",
+    "typescript": "^5.8.0"
+  }
+}
