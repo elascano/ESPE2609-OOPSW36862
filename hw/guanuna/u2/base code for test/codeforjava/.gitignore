@@ -1,0 +1,7 @@
+target/
+build/
+nbproject/private/
+private/
+*.class
+*.log
+.DS_Store

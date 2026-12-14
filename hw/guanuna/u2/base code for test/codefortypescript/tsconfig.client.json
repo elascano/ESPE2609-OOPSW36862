@@ -1,0 +1,21 @@
+{
+  "compilerOptions": {
+    "target": "ES2020",
+    "module": "ES2020",
+    "moduleResolution": "node",
+    "lib": ["ES2020", "DOM", "DOM.Iterable"],
+    "outDir": "view/public/js",
+    "rootDir": ".",
+    "strict": true,
+    "forceConsistentCasingInFileNames": true,
+    "skipLibCheck": true,
+    "sourceMap": false
+  },
+  "include": [
+    "view/client/**/*.ts",
+    "model/contact.ts",
+    "model/user.ts",
+    "model/validation.ts",
+    "utils/dateUtils.ts"
+  ]
+}

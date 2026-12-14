@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Contacts Book (TypeScript)</title>
+  <link rel="icon" href="data:,">
+  <link rel="stylesheet" href="/styles.css">
+</head>
+<body>
+  <main class="app">
+    <section id="login-screen" class="screen">
+      <h1>LOGIN TO CONTACTS</h1>
+
+      <form id="login-form" class="panel form-grid" novalidate>
+        <label for="login-username">User Name:</label>
+        <input id="login-username" name="username" type="text" autocomplete="username" autofocus>
+
+        <label for="login-password">Password:</label>
+        <input id="login-password" name="password" type="password" autocomplete="current-password">
+
+        <label for="login-role">Type:</label>
+        <select id="login-role" name="role">
+          <option value="Manager">Manager</option>
+          <option value="Friends">Friends</option>
+        </select>
+
+        <div class="buttons full">
+          <button type="submit" id="login-submit" class="primary">Login</button>
+          <button type="button" id="login-cancel" class="secondary">Cancel</button>
+        </div>
+
+        <p id="login-status" class="status full" role="status" aria-live="polite"></p>
+      </form>
+
+      <p class="hint">
+        Usuarios de prueba: <strong>admin / 1234</strong> (Manager) y
+        <strong>friend / 1234</strong> (Friends).
+      </p>
+    </section>
+
+    <section id="contacts-screen" class="screen hidden">
+      <header class="screen-header">
+        <h1>ADD CONTACT</h1>
+        <span id="session-user" class="session"></span>
+      </header>
+
+      <form id="contact-form" class="panel form-grid" novalidate>
+        <label for="contact-id">id:</label>
+        <input id="contact-id" name="id" type="text" inputmode="numeric">
+
+        <label for="contact-full-name">Full Name:</label>
+        <input id="contact-full-name" name="fullName" type="text">
+
+        <label for="contact-email">Email:</label>
+        <input id="contact-email" name="email" type="text" inputmode="email">
+
+        <label for="contact-phone">Cell Phone Number:</label>
+        <input id="contact-phone" name="cellPhoneNumber" type="text" inputmode="tel">
+
+        <label for="contact-instagram">Instagram:</label>
+        <input id="contact-instagram" name="instagram" type="text">
+
+        <label for="contact-facebook">Facebook:</label>
+        <input id="contact-facebook" name="facebook" type="text">
+
+        <label for="contact-is-known">Know:</label>
+        <label class="checkbox"><input id="contact-is-known" name="isKnown" type="checkbox"> Yes</label>
+
+        <label for="contact-type">Type:</label>
+        <select id="contact-type" name="type">
+          <option value="Friend">Friend</option>
+          <option value="Family">Family</option>
+          <option value="Job Mate">Job Mate</option>
+          <option value="Gym Mate">Gym Mate</option>
+          <option value="Highschool">Highschool</option>
+        </select>
+
+        <label for="contact-gender">Gender:</label>
+        <select id="contact-gender" name="gender">
+          <option value="M">M</option>
+          <option value="F">F</option>
+        </select>
+
+        <label for="contact-birth-date">Birth Date:</label>
+        <input id="contact-birth-date" name="birthDate" type="text" placeholder="dd/MM/yyyy">
+
+        <label for="contact-hobbies">Hobbies:</label>
+        <select id="contact-hobbies" name="hobbies" class="field-wide" multiple size="8">
+          <option value="Pay the guitar">Pay the guitar</option>
+          <option value="Watch movies">Watch movies</option>
+          <option value="Play soccer">Play soccer</option>
+          <option value="Play Basketball">Play Basketball</option>
+          <option value="Reading">Reading</option>
+          <option value="Cooking">Cooking</option>
+          <option value="Swimming">Swimming</option>
+          <option value="Running">Running</option>
+        </select>
+
+        <label for="contact-comments">Comments:</label>
+        <textarea id="contact-comments" name="comments" class="field-wide" rows="4"
+          placeholder="Comentarios opcionales (máximo 500 caracteres)."></textarea>
+
+        <div class="buttons full">
+          <button type="submit" id="contact-save" class="success">Save</button>
+          <button type="button" id="contact-clear" class="secondary">Clear</button>
+          <button type="button" id="contact-logout" class="secondary">Logout</button>
+        </div>
+
+        <p id="contact-status" class="status full" role="status" aria-live="polite"></p>
+        <pre id="contact-result" class="result full hidden"></pre>
+      </form>
+    </section>
+  </main>
+
+  <script type="module" src="/js/view/client/main.js"></script>
+</body>
+</html>

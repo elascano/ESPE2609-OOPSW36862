@@ -1,0 +1,18 @@
+{
+  "version": "0.2.0",
+  "configurations": [
+    {
+      "name": "Ejecutar Contacts Book (TypeScript)",
+      "type": "node",
+      "request": "launch",
+      "program": "${workspaceFolder}/dist/app.js",
+      "cwd": "${workspaceFolder}",
+      "console": "integratedTerminal",
+      "preLaunchTask": "Compilar TypeScript",
+      "skipFiles": ["<node_internals>/**"],
+      "env": {
+        "APP_OPEN_BROWSER": "true"
+      }
+    }
+  ]
+}
