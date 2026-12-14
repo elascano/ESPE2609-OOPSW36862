@@ -16,38 +16,13 @@ public class Contact {
     private String email;
     private String cellPhoneNumber;
     private String instagram;
-    private String Facebook;
+    private String facebook;
     private boolean isKnow;
-    private String type; //Family/HightSchool/job/team mate/Gym/Friend
+    private String type; //family/Highschool/Job/Team mate/Gym/Friend
     private char gender; //male/female
     private String hobbies[];
     private Date birthDate;
     private String comments;
-
-    @Override
-    public String toString() {
-        return "Contact{" + "id=" + id + "\n fullName=" + fullName + 
-                "\n email=" + email + "\ncellPhoneNumber=" + cellPhoneNumber + "\ninstagram=" + 
-                instagram + "\nFacebook=" + Facebook + "\nisKnow=" + isKnow + "\ntype=" + type + 
-                "\n gender=" + gender + "\n hobbies=" + hobbies + "\n birthDate=" + birthDate + "\n comments=" + 
-                comments + '}';
-        
-    }
-
-    public Contact(int id, String fullName, String email, String cellPhoneNumber, String instagram, String Facebook, boolean isKnow, String type, char gender, String[] hobbies, Date birthDate, String comments) {
-        this.id = id;
-        this.fullName = fullName;
-        this.email = email;
-        this.cellPhoneNumber = cellPhoneNumber;
-        this.instagram = instagram;
-        this.Facebook = Facebook;
-        this.isKnow = isKnow;
-        this.type = type;
-        this.gender = gender;
-        this.hobbies = hobbies;
-        this.birthDate = birthDate;
-        this.comments = comments;
-    }
 
     /**
      * @return the id
@@ -120,17 +95,17 @@ public class Contact {
     }
 
     /**
-     * @return the Facebook
+     * @return the facebook
      */
     public String getFacebook() {
-        return Facebook;
+        return facebook;
     }
 
     /**
-     * @param Facebook the Facebook to set
+     * @param facebook the facebook to set
      */
-    public void setFacebook(String Facebook) {
-        this.Facebook = Facebook;
+    public void setFacebook(String facebook) {
+        this.facebook = facebook;
     }
 
     /**
@@ -216,5 +191,32 @@ public class Contact {
     public void setComments(String comments) {
         this.comments = comments;
     }
+
+    public Contact(int id, String fullName, String email, String cellPhoneNumber, String instagram, String facebook, boolean isKnow, String type, char gender, String[] hobbies, Date birthDate, String comments) {
+        this.id = id;
+        this.fullName = fullName;
+        this.email = email;
+        this.cellPhoneNumber = cellPhoneNumber;
+        this.instagram = instagram;
+        this.facebook = facebook;
+        this.isKnow = isKnow;
+        this.type = type;
+        this.gender = gender;
+        this.hobbies = hobbies;
+        this.birthDate = birthDate;
+        this.comments = comments;
+    }
+
+    @Override
+    public String toString() {
+        return "id=" + id + "\n fullName=" + fullName + 
+                "\n email=" + email + "\n cellPhoneNumber=" + cellPhoneNumber + 
+                "\n instagram=" + instagram + "\n facebook=" + facebook + 
+                "\n isKnow=" + isKnow + "\n type=" + type + 
+                "\n gender=" + gender + "\n hobbies=" + hobbies + 
+                "\n birthDate=" + birthDate + "\n comments=" + comments ;
+    }
+    
+    
     
 }
