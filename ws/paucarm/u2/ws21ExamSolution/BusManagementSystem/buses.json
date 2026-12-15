@@ -1,0 +1,37 @@
+[
+  {
+    "id": 1,
+    "plate": "PAB-1234",
+    "model": "Hino AK",
+    "capacity": 45,
+    "farePerPassenger": 0.35
+  },
+  {
+    "id": 2,
+    "plate": "PBC-2345",
+    "model": "Mercedes OF 1721",
+    "capacity": 50,
+    "farePerPassenger": 0.35
+  },
+  {
+    "id": 3,
+    "plate": "PCD-3456",
+    "model": "Volkswagen 17.210",
+    "capacity": 42,
+    "farePerPassenger": 0.30
+  },
+  {
+    "id": 4,
+    "plate": "PDE-4567",
+    "model": "Chevrolet FTR",
+    "capacity": 44,
+    "farePerPassenger": 0.40
+  },
+  {
+    "id": 5,
+    "plate": "PEF-5678",
+    "model": "Scania K310",
+    "capacity": 48,
+    "farePerPassenger": 1.25
+  }
+]
