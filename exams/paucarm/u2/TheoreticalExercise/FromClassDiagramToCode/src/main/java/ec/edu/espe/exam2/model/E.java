@@ -1,0 +1,26 @@
+package ec.edu.espe.exam2.model;
+
+
+public class E {
+    private String description;
+
+    public E(String description) {
+        setDescription(description);
+    }
+
+    public String getDescription() {
+        return description;
+    }
+
+    public void setDescription(String description) {
+        if (description == null || description.isBlank()) {
+            throw new IllegalArgumentException("The description cannot be empty.");
+        }
+        this.description = description;
+    }
+
+    @Override
+    public String toString() {
+        return "E{description='" + description + "'}";
+    }
+}
