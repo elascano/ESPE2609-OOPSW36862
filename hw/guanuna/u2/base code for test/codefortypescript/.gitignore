@@ -1,0 +1,7 @@
+node_modules/
+dist/
+view/public/js/
+.npm-cache/
+*.log
+npm-debug.log*
+.env

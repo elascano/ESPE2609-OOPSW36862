@@ -1,0 +1,14 @@
+{
+  "name": "cellphone-app",
+  "version": "1.0.0",
+  "description": "WS21 - Cellphone App: save and read cellphones from a JSON file",
+  "author": "Andrés Pachacama, ByteWorks, @ESPE",
+  "main": "dist/index.js",
+  "scripts": {
+    "start": "tsc && node dist/index.js"
+  },
+  "devDependencies": {
+    "@types/node": "^22.10.0",
+    "typescript": "^5.7.2"
+  }
+}

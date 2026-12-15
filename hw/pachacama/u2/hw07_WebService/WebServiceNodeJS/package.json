@@ -1,0 +1,16 @@
+{
+  "name": "hw07-webservice-nodejs",
+  "version": "1.0.0",
+  "description": "HW07 - Web servers with Node.js (http module and Express)",
+  "author": "Andrés Pachacama, ByteWorks, @ESPE",
+  "license": "ISC",
+  "type": "commonjs",
+  "main": "server.js",
+  "scripts": {
+    "hello": "node helloServer.js",
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "express": "^5.1.0"
+  }
+}

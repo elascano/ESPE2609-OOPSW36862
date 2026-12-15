@@ -1,0 +1,12 @@
+{
+  "name": "hw10gui",
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite"
+  },
+  "devDependencies": {
+    "typescript": "^5.6.0",
+    "vite": "^5.0.0"
+  }
+}

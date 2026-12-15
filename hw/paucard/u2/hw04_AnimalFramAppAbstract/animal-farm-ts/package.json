@@ -1,0 +1,14 @@
+{
+  "name": "animal-farm-app-v3",
+  "version": "1.0.0",
+  "description": "AnimalFarmApp reescrito en TypeScript",
+  "scripts": {
+    "build": "tsc",
+    "start": "npm run build && node dist/view/AnimalFarmApp.js",
+    "dev": "ts-node src/view/AnimalFarmApp.ts"
+  },
+  "devDependencies": {
+    "ts-node": "^10.9.2",
+    "typescript": "^5.4.0"
+  }
+}
