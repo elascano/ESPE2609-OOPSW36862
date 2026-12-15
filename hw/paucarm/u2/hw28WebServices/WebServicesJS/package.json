@@ -1,0 +1,14 @@
+{
+  "name": "hw28-webservices-js",
+  "version": "1.0.0",
+  "main": "index.js",
+  "scripts": { "start": "node index.js" },
+  "author": "Paucar Matias",
+  "license": "ISC",
+  "type": "commonjs",
+  "dependencies": {
+    "dotenv": "^17.0.0",
+    "express": "^5.1.0",
+    "mongoose": "^9.0.0"
+  }
+}
