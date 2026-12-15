@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Furniture Management</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <main>
+        <h1>FURNITURE MANAGEMENT</h1>
+        <h2>Furniture Form</h2>
+        <form id="furnitureForm">
+            <div class="field">
+                <label for="id">Furniture ID:</label>
+                <input id="id" type="number" min="1" step="1" required>
+            </div>
+            <div class="field">
+                <label for="name">Name:</label>
+                <input id="name" type="text" required>
+            </div>
+            <div class="field">
+                <label for="description">Description:</label>
+                <textarea id="description" rows="2" required></textarea>
+            </div>
+            <div class="field">
+                <label for="unitPrice">Unit Price ($):</label>
+                <input id="unitPrice" type="number" min="0" step="0.01" required>
+            </div>
+            <div class="field">
+                <label for="quantity">Quantity:</label>
+                <input id="quantity" type="number" min="1" step="1" required>
+            </div>
+            <div class="field">
+                <label for="totalPrice">Total Price ($):</label>
+                <input id="totalPrice" type="text" value="0.00" readonly>
+            </div>
+            <div class="buttons">
+                <button id="createButton" type="button">Create</button>
+                <button id="listButton" type="button">List All</button>
+                <button id="findButton" type="button">Find by ID</button>
+                <button id="updateButton" type="button">Update</button>
+                <button id="deleteButton" type="button">Delete</button>
+                <button id="clearButton" type="button">Clear</button>
+            </div>
+        </form>
+        <p id="message" role="status"></p>
+        <h2>Furniture List</h2>
+        <div class="table-wrapper">
+            <table>
+                <thead>
+                    <tr>
+                        <th>ID</th>
+                        <th>Name</th>
+                        <th>Description</th>
+                        <th>Unit Price</th>
+                        <th>Quantity</th>
+                        <th>Total Price</th>
+                    </tr>
+                </thead>
+                <tbody id="furnitureTable"></tbody>
+            </table>
+        </div>
+    </main>
+    <script src="FurnitureView.js"></script>
+</body>
+</html>

@@ -1,0 +1,105 @@
+body {
+    font-family: Arial, sans-serif;
+    background: #f0f0f0;
+    margin: 0;
+}
+
+main {
+    max-width: 850px;
+    margin: 25px auto;
+    padding: 25px;
+    background: white;
+    border: 1px solid #cccccc;
+}
+
+h1 {
+    font-size: 24px;
+    text-align: center;
+}
+
+h2 {
+    font-size: 17px;
+    margin-top: 25px;
+}
+
+.field {
+    display: grid;
+    grid-template-columns: 160px 1fr;
+    gap: 12px;
+    margin-bottom: 13px;
+    align-items: center;
+}
+
+label {
+    text-align: right;
+}
+
+input, textarea {
+    padding: 7px;
+    font: 14px Arial, sans-serif;
+    border: 1px solid #aaaaaa;
+    width: 100%;
+    box-sizing: border-box;
+}
+
+input[readonly] {
+    background: #eeeeee;
+}
+
+.buttons {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    justify-content: center;
+    margin-top: 20px;
+}
+
+button {
+    padding: 8px 12px;
+    cursor: pointer;
+}
+
+#message {
+    min-height: 20px;
+    color: #23642b;
+}
+
+#message.error {
+    color: #b42318;
+}
+
+.table-wrapper {
+    overflow-x: auto;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: 13px;
+}
+
+th, td {
+    padding: 9px;
+    border: 1px solid #cccccc;
+    text-align: left;
+}
+
+th {
+    background: #eeeeee;
+}
+
+@media (max-width: 600px) {
+    main {
+        margin: 10px;
+        padding: 12px;
+    }
+
+    .field {
+        grid-template-columns: 1fr;
+        gap: 4px;
+    }
+
+    label {
+        text-align: left;
+    }
+}
