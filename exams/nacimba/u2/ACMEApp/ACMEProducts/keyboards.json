@@ -1,0 +1,7 @@
+[
+  { "_id": 1, "name": "Logitech K120", "unitPrice": 12.50, "quantity": 10 },
+  { "_id": 2, "name": "Redragon Kumara K552", "unitPrice": 39.99, "quantity": 5 },
+  { "_id": 3, "name": "HyperX Alloy Origins", "unitPrice": 89.90, "quantity": 3 },
+  { "_id": 4, "name": "Razer BlackWidow V3", "unitPrice": 109.00, "quantity": 2 },
+  { "_id": 5, "name": "Genius KB-118", "unitPrice": 8.75, "quantity": 20 }
+]
