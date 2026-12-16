@@ -1,0 +1,233 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<Form version="1.3" maxVersion="1.9" type="org.netbeans.modules.form.forminfo.JFrameFormInfo">
+  <Properties>
+    <Property name="defaultCloseOperation" type="int" value="2" />
+    <Property name="title" type="java.lang.String" value="Countries MVC — Registro de países" />
+  </Properties>
+  <SyntheticProperties>
+    <SyntheticProperty name="formSizePolicy" type="int" value="1" />
+    <SyntheticProperty name="generateCenter" type="boolean" value="true" />
+  </SyntheticProperties>
+  <AuxValues>
+    <AuxValue name="FormSettings_autoResourcing" type="java.lang.Integer" value="0" />
+    <AuxValue name="FormSettings_autoSetComponentName" type="java.lang.Boolean" value="false" />
+    <AuxValue name="FormSettings_generateFQN" type="java.lang.Boolean" value="true" />
+    <AuxValue name="FormSettings_generateMnemonicsCode" type="java.lang.Boolean" value="false" />
+    <AuxValue name="FormSettings_i18nAutoMode" type="java.lang.Boolean" value="false" />
+    <AuxValue name="FormSettings_layoutCodeTarget" type="java.lang.Integer" value="1" />
+    <AuxValue name="FormSettings_variablesLocal" type="java.lang.Boolean" value="false" />
+    <AuxValue name="FormSettings_variablesModifier" type="java.lang.Integer" value="2" />
+  </AuxValues>
+  <Layout>
+    <DimensionLayout dim="0">
+      <Group type="103" groupAlignment="0" attributes="0">
+        <Group type="102" alignment="0" attributes="0">
+          <EmptySpace min="-2" pref="16" max="-2" attributes="0" />
+          <Group type="103" groupAlignment="0" attributes="0">
+            <Group type="102" alignment="0" attributes="0">
+              <Group type="103" groupAlignment="0" attributes="0">
+                <Component id="lblId" max="-2" attributes="0" min="-2" />
+                <Component id="txtId" max="32767" attributes="0" pref="185" />
+              </Group>
+              <EmptySpace min="-2" pref="10" max="-2" attributes="0" />
+              <Group type="103" groupAlignment="0" attributes="0">
+                <Component id="lblName" max="-2" attributes="0" min="-2" />
+                <Component id="txtName" max="32767" attributes="0" pref="170" />
+              </Group>
+              <EmptySpace min="-2" pref="10" max="-2" attributes="0" />
+              <Group type="103" groupAlignment="0" attributes="0">
+                <Component id="lblIsoCode" max="-2" attributes="0" min="-2" />
+                <Component id="txtIsoCode" max="32767" attributes="0" pref="95" />
+              </Group>
+              <EmptySpace min="-2" pref="10" max="-2" attributes="0" />
+              <Group type="103" groupAlignment="0" attributes="0">
+                <Component id="lblPopulation" max="-2" attributes="0" min="-2" />
+                <Component id="txtPopulation" max="32767" attributes="0" pref="120" />
+              </Group>
+              <EmptySpace min="-2" pref="10" max="-2" attributes="0" />
+              <Group type="103" groupAlignment="0" attributes="0">
+                <Component id="lblAreaSqKm" max="-2" attributes="0" min="-2" />
+                <Component id="txtAreaSqKm" max="32767" attributes="0" pref="120" />
+              </Group>
+              <EmptySpace min="-2" pref="10" max="-2" attributes="0" />
+              <Group type="103" groupAlignment="0" attributes="0">
+                <Component id="lblGdpUsd" max="-2" attributes="0" min="-2" />
+                <Component id="txtGdpUsd" max="32767" attributes="0" pref="145" />
+              </Group>
+            </Group>
+            <Group type="102" alignment="0" attributes="0">
+              <Component id="btnCreate" max="-2" attributes="0" min="-2" />
+              <EmptySpace min="-2" pref="8" max="-2" attributes="0" />
+              <Component id="btnUpdate" max="-2" attributes="0" min="-2" />
+              <EmptySpace min="-2" pref="8" max="-2" attributes="0" />
+              <Component id="btnDelete" max="-2" attributes="0" min="-2" />
+              <EmptySpace min="-2" pref="8" max="-2" attributes="0" />
+              <Component id="btnClear" max="-2" attributes="0" min="-2" />
+              <EmptySpace min="-2" pref="8" max="-2" attributes="0" />
+              <Component id="btnFind" max="-2" attributes="0" min="-2" />
+              <EmptySpace min="-2" pref="8" max="-2" attributes="0" />
+              <Component id="btnRefresh" max="-2" attributes="0" min="-2" />
+            </Group>
+            <Component id="scrCountries" max="32767" attributes="0" pref="930" />
+            <Component id="lblStatus" max="-2" attributes="0" min="-2" />
+          </Group>
+          <EmptySpace min="-2" pref="16" max="-2" attributes="0" />
+        </Group>
+      </Group>
+    </DimensionLayout>
+    <DimensionLayout dim="1">
+      <Group type="103" groupAlignment="0" attributes="0">
+        <Group type="102" alignment="0" attributes="0">
+          <EmptySpace min="-2" pref="14" max="-2" attributes="0" />
+          <Group type="103" groupAlignment="3" attributes="0">
+            <Component id="lblId" max="-2" attributes="0" min="-2" />
+            <Component id="lblName" max="-2" attributes="0" min="-2" />
+            <Component id="lblIsoCode" max="-2" attributes="0" min="-2" />
+            <Component id="lblPopulation" max="-2" attributes="0" min="-2" />
+            <Component id="lblAreaSqKm" max="-2" attributes="0" min="-2" />
+            <Component id="lblGdpUsd" max="-2" attributes="0" min="-2" />
+          </Group>
+          <EmptySpace min="-2" pref="4" max="-2" attributes="0" />
+          <Group type="103" groupAlignment="3" attributes="0">
+            <Component id="txtId" max="-2" attributes="0" min="-2" />
+            <Component id="txtName" max="-2" attributes="0" min="-2" />
+            <Component id="txtIsoCode" max="-2" attributes="0" min="-2" />
+            <Component id="txtPopulation" max="-2" attributes="0" min="-2" />
+            <Component id="txtAreaSqKm" max="-2" attributes="0" min="-2" />
+            <Component id="txtGdpUsd" max="-2" attributes="0" min="-2" />
+          </Group>
+          <EmptySpace min="-2" pref="10" max="-2" attributes="0" />
+          <Group type="103" groupAlignment="3" attributes="0">
+            <Component id="btnCreate" max="-2" attributes="0" min="-2" />
+            <Component id="btnUpdate" max="-2" attributes="0" min="-2" />
+            <Component id="btnDelete" max="-2" attributes="0" min="-2" />
+            <Component id="btnClear" max="-2" attributes="0" min="-2" />
+            <Component id="btnFind" max="-2" attributes="0" min="-2" />
+            <Component id="btnRefresh" max="-2" attributes="0" min="-2" />
+          </Group>
+          <EmptySpace min="-2" pref="12" max="-2" attributes="0" />
+          <Component id="scrCountries" max="32767" attributes="0" pref="320" />
+          <EmptySpace min="-2" pref="10" max="-2" attributes="0" />
+          <Component id="lblStatus" max="-2" attributes="0" min="-2" />
+          <EmptySpace min="-2" pref="14" max="-2" attributes="0" />
+        </Group>
+      </Group>
+    </DimensionLayout>
+  </Layout>
+  <SubComponents>
+    <Component class="javax.swing.JLabel" name="lblId">
+      <Properties>
+        <Property name="labelFor" type="java.awt.Component" editor="org.netbeans.modules.form.ComponentChooserEditor">
+          <ComponentRef name="txtId" />
+        </Property>
+        <Property name="text" type="java.lang.String" value="ID de MongoDB" />
+      </Properties>
+    </Component>
+    <Component class="javax.swing.JTextField" name="txtId" />
+    <Component class="javax.swing.JLabel" name="lblName">
+      <Properties>
+        <Property name="labelFor" type="java.awt.Component" editor="org.netbeans.modules.form.ComponentChooserEditor">
+          <ComponentRef name="txtName" />
+        </Property>
+        <Property name="text" type="java.lang.String" value="País" />
+      </Properties>
+    </Component>
+    <Component class="javax.swing.JTextField" name="txtName" />
+    <Component class="javax.swing.JLabel" name="lblIsoCode">
+      <Properties>
+        <Property name="labelFor" type="java.awt.Component" editor="org.netbeans.modules.form.ComponentChooserEditor">
+          <ComponentRef name="txtIsoCode" />
+        </Property>
+        <Property name="text" type="java.lang.String" value="ISO (3 letras)" />
+      </Properties>
+    </Component>
+    <Component class="javax.swing.JTextField" name="txtIsoCode" />
+    <Component class="javax.swing.JLabel" name="lblPopulation">
+      <Properties>
+        <Property name="labelFor" type="java.awt.Component" editor="org.netbeans.modules.form.ComponentChooserEditor">
+          <ComponentRef name="txtPopulation" />
+        </Property>
+        <Property name="text" type="java.lang.String" value="Población" />
+      </Properties>
+    </Component>
+    <Component class="javax.swing.JTextField" name="txtPopulation" />
+    <Component class="javax.swing.JLabel" name="lblAreaSqKm">
+      <Properties>
+        <Property name="labelFor" type="java.awt.Component" editor="org.netbeans.modules.form.ComponentChooserEditor">
+          <ComponentRef name="txtAreaSqKm" />
+        </Property>
+        <Property name="text" type="java.lang.String" value="Área (km²)" />
+      </Properties>
+    </Component>
+    <Component class="javax.swing.JTextField" name="txtAreaSqKm" />
+    <Component class="javax.swing.JLabel" name="lblGdpUsd">
+      <Properties>
+        <Property name="labelFor" type="java.awt.Component" editor="org.netbeans.modules.form.ComponentChooserEditor">
+          <ComponentRef name="txtGdpUsd" />
+        </Property>
+        <Property name="text" type="java.lang.String" value="PIB (USD)" />
+      </Properties>
+    </Component>
+    <Component class="javax.swing.JTextField" name="txtGdpUsd" />
+    <Component class="javax.swing.JButton" name="btnCreate">
+      <Properties>
+        <Property name="text" type="java.lang.String" value="Crear" />
+      </Properties>
+    </Component>
+    <Component class="javax.swing.JButton" name="btnUpdate">
+      <Properties>
+        <Property name="text" type="java.lang.String" value="Actualizar" />
+        <Property name="enabled" type="boolean" value="false" />
+      </Properties>
+    </Component>
+    <Component class="javax.swing.JButton" name="btnDelete">
+      <Properties>
+        <Property name="text" type="java.lang.String" value="Eliminar" />
+        <Property name="enabled" type="boolean" value="false" />
+      </Properties>
+    </Component>
+    <Component class="javax.swing.JButton" name="btnClear">
+      <Properties>
+        <Property name="text" type="java.lang.String" value="Limpiar" />
+      </Properties>
+    </Component>
+    <Component class="javax.swing.JButton" name="btnFind">
+      <Properties>
+        <Property name="text" type="java.lang.String" value="Buscar ID" />
+      </Properties>
+    </Component>
+    <Component class="javax.swing.JButton" name="btnRefresh">
+      <Properties>
+        <Property name="text" type="java.lang.String" value="Recargar" />
+      </Properties>
+    </Component>
+    <Container class="javax.swing.JScrollPane" name="scrCountries">
+      <Layout class="org.netbeans.modules.form.compat2.layouts.support.JScrollPaneSupportLayout" />
+      <SubComponents>
+        <Component class="javax.swing.JTable" name="tblCountries">
+          <Properties>
+            <Property name="model" type="javax.swing.table.TableModel" editor="org.netbeans.modules.form.editors2.TableModelEditor">
+              <Table columnCount="8" rowCount="0">
+                <Column editable="false" title="País" type="java.lang.Object" />
+                <Column editable="false" title="ISO" type="java.lang.Object" />
+                <Column editable="false" title="Población" type="java.lang.Object" />
+                <Column editable="false" title="Área (km²)" type="java.lang.Object" />
+                <Column editable="false" title="PIB (USD)" type="java.lang.Object" />
+                <Column editable="false" title="Hab./km²" type="java.lang.Object" />
+                <Column editable="false" title="PIB por hab." type="java.lang.Object" />
+                <Column editable="false" title="Densidad" type="java.lang.Object" />
+              </Table>
+            </Property>
+            <Property name="fillsViewportHeight" type="boolean" value="true" />
+            <Property name="rowHeight" type="int" value="24" />
+          </Properties>
+        </Component>
+      </SubComponents>
+    </Container>
+    <Component class="javax.swing.JLabel" name="lblStatus">
+      <Properties>
+        <Property name="text" type="java.lang.String" value=" " />
+      </Properties>
+    </Component>
+  </SubComponents>
+</Form>
