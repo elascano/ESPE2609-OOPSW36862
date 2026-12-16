@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>ACME - Pencils</title>
+    <link rel="stylesheet" href="styles.css">
+    <script src="dist/bundle.js" defer></script>
+</head>
+<body>
+    <main id="frmPencil">
+        <h1>ACME - Pencils</h1>
+        <section id="pnlData">
+            <label for="txtId">Id</label>
+            <input id="txtId" type="text">
+            <label for="txtDescription">Descripción</label>
+            <input id="txtDescription" type="text">
+            <label for="txtQuantity">Cantidad</label>
+            <input id="txtQuantity" type="text">
+            <label for="txtUnitPrice">Precio unitario</label>
+            <input id="txtUnitPrice" type="text">
+            <label for="txtThreshold">Umbral para eliminar</label>
+            <input id="txtThreshold" type="text" value="5">
+        </section>
+        <section id="pnlButtons">
+            <button id="btnCreate">Crear</button>
+            <button id="btnFind">Buscar por id</button>
+            <button id="btnUpdate">Actualizar</button>
+            <button id="btnDelete">Eliminar</button>
+            <button id="btnList">Listar todos</button>
+            <button id="btnClear">Limpiar</button>
+        </section>
+        <p id="lblMessage"></p>
+        <table id="tblPencils">
+            <thead>
+                <tr><th>Id</th><th>Descripción</th><th>Cantidad</th><th>Precio</th><th>Valor total</th></tr>
+            </thead>
+            <tbody></tbody>
+        </table>
+    </main>
+</body>
+</html>
