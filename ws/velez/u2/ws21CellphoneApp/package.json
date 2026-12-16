@@ -1,0 +1,12 @@
+{
+  "name": "cellphone-app",
+  "version": "1.0.0",
+  "author": "Yandry Velez",
+  "main": "dist/index.js",
+  "scripts": {
+    "start": "tsc && node dist/index.js"
+  },
+  "devDependencies": {
+    "@types/node": "^26.6.6"
+  }
+}

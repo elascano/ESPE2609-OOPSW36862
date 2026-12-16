@@ -11,7 +11,7 @@ import javax.swing.JOptionPane;
 
 /**
  *
- * @author Usuario
+ * @author Yandry Velez, Codelex, @ESPE
  */
 public class FrmContacs extends javax.swing.JFrame {
     

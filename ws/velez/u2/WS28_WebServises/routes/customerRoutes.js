@@ -11,4 +11,16 @@ router.get("/customers", async (req, res) => {
     }
 });
 
+router.get("/customer/:id", async (req, res) => {
+    try {
+        const customerObject = await customer.findOne({ id: Number(req.params.id) });
+        if (customerObject == null) {
+            return res.status(404).json({ message: "Customer not found" });
+        }
+        res.json(customerObject);
+    } catch (err) {
+        res.status(500).json({ message: err.message });
+    }
+});
+
 module.exports = router;
