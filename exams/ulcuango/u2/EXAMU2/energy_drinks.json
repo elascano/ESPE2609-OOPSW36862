@@ -1,0 +1,17 @@
+[
+    {
+        "id": 1,
+        "name": "Monster Energy Green 473ml",
+        "base_price": 2.5
+    },
+    {
+        "id": 2,
+        "name": "Red Bull Original 250ml",
+        "base_price": 2.2
+    },
+    {
+        "id": 3,
+        "name": "Vive 100 Original 300ml",
+        "base_price": 1.0
+    }
+]
