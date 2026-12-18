@@ -1,0 +1,14 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "AnimalFarmApp"
+version = "0.9"
+requires-python = ">=3.10"
+
+[project.scripts]
+animalfarmapp = "ec.edu.espe.animalfarmapp.view.AnimalFarmApp:AnimalFarmApp.main"
+
+[tool.setuptools.packages.find]
+where = ["src"]

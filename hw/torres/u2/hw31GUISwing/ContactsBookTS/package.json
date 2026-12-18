@@ -1,0 +1,15 @@
+{
+  "name": "hw31-contactsbook-ts",
+  "version": "0.9.0",
+  "type": "module",
+  "scripts": {
+    "start": "vite --open",
+    "check": "tsc --noEmit"
+  },
+  "author": "Paucar Matias",
+  "license": "ISC",
+  "devDependencies": {
+    "typescript": "~5.9.0",
+    "vite": "^7.0.0"
+  }
+}
