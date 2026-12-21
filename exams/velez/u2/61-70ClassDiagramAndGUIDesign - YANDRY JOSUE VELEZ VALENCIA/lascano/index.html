@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>ACME Company - Rice Management</title>
+</head>
+<body>
+  <h1>ACME Company - Rice Management</h1>
+
+  <p id="alertMessage" role="alert"></p>
+
+  <section>
+    <h2>Create Rice</h2>
+    <form id="createRiceForm">
+      <div>
+        <label for="createId">ID:</label>
+        <input type="text" id="createId" name="id" placeholder="Enter Rice ID" required />
+      </div>
+      <div>
+        <label for="createBrand">Brand:</label>
+        <input type="text" id="createBrand" name="brand" placeholder="Enter Rice Brand" required />
+      </div>
+      <div>
+        <label for="createWeight">Weight (Kg):</label>
+        <input type="number" id="createWeight" name="weightKg" placeholder="Enter Weight (Kg)" min="0.01" step="0.01" required />
+      </div>
+      <div>
+        <label for="createTotalPrice">Total Price ($):</label>
+        <input type="text" id="createTotalPrice" name="totalPrice" value="0.00" readonly />
+      </div>
+      <div>
+        <button type="submit" id="createRiceButton">Create Rice</button>
+      </div>
+    </form>
+  </section>
+
+  <hr />
+
+  <section>
+    <h2>Find Rice by ID</h2>
+    <form id="findRiceForm">
+      <div>
+        <label for="findId">ID:</label>
+        <input type="text" id="findId" name="findId" placeholder="Enter Rice ID" required />
+        <button type="submit" id="findRiceButton">Find</button>
+      </div>
+    </form>
+    <div id="findResult"></div>
+  </section>
+
+  <hr />
+
+  <section>
+    <h2>Delete Rice</h2>
+    <form id="deleteRiceForm">
+      <div>
+        <label for="deleteId">ID:</label>
+        <input type="text" id="deleteId" name="deleteId" placeholder="Enter Rice ID" required />
+      </div>
+      <div>
+        <label for="deleteThreshold">Threshold:</label>
+        <input type="number" id="deleteThreshold" name="deleteThreshold" value="5" min="0" step="1" required />
+      </div>
+      <div>
+        <button type="submit" id="deleteRiceButton">Delete</button>
+      </div>
+    </form>
+  </section>
+
+  <hr />
+
+  <section>
+    <h2>Rice Inventory (List All)</h2>
+    <table border="1" cellpadding="6" cellspacing="0">
+      <thead>
+        <tr>
+          <th>ID</th>
+          <th>Brand</th>
+          <th>Weight (Kg)</th>
+          <th>Computed Total Price ($)</th>
+        </tr>
+      </thead>
+      <tbody id="inventoryTableBody"></tbody>
+    </table>
+  </section>
+
+  <script type="module" src="/client/view/RiceView.js"></script>
+</body>
+</html>
